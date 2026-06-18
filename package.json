@@ -1,0 +1,20 @@
+{
+  "name": "agentin-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scheduled automation scripts for AgentIn (Appdyn, OKD, OKD_JTN, HC_tools)",
+  "scripts": {
+    "appdyn": "node scripts/appdyn/index.js",
+    "okd": "node scripts/okd/index.js",
+    "okd-jtn": "node scripts/okd-jtn/index.js",
+    "hctools": "node scripts/hctools/index.js",
+    "scheduler": "node scheduler.js"
+  },
+  "dependencies": {
+    "axios": "1.7.2",
+    "dotenv": "16.4.5",
+    "form-data": "4.0.0",
+    "node-cron": "3.0.3",
+    "playwright": "1.45.0"
+  }
+}
